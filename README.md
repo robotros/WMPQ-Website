@@ -37,14 +37,12 @@ The following will be required to build and run this program
     "eslint-plugin-react": "^7.13.0",
     "fstream": "^1.0.12",
     "install": "^0.12.2",
-    "npm": "^6.9.0",
     "papaparse": "^4.6.3",
     "prop-types": "^15.7.2",
     "qs": "^6.7.0",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "react-router-dom": "^4.3.1",
-    "tar": "^4.4.10"
+    "react-router-dom": "^4.3.1"
 ```
 
 ## Footnotes
